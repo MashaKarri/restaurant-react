@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkrestaurant_react=self.webpackChunkrestaurant_react||[]).push([[375],{375(e,r,a){a.r(r),a.d(r,{default:()=>s});var t=a(895),n=a(579);function s(){return(0,n.jsx)(n.Fragment,{children:(0,n.jsx)("main",{children:(0,n.jsx)(t.sv,{})})})}}}]);
+//# sourceMappingURL=375.dde191d7.chunk.js.map
